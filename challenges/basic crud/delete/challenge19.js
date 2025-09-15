@@ -2,7 +2,7 @@
 Remove the student with email "temp@university.edu".
 */
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge19() {
   try {
     const result = await StudentModel.findOneAndDelete({

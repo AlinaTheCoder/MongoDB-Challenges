@@ -4,8 +4,8 @@ Add an enrollment record for student "STU001" enrolling in course "CS101" for "F
 */
 // i think that also i have to aslo change the currentEnrollment in courses collection but how
 
-import EnrollmentModel from "../../models/Enrollment.js";
-import courseModel from "../../models/Course.js";
+import EnrollmentModel from "../../../models/Enrollment.js";
+import courseModel from "../../../models/Course.js";
 
 async function challenge04() {
   try {

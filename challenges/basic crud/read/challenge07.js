@@ -3,7 +3,7 @@ Find all courses that have more than 20 maximum students.
 */
 //  as i do have currentEnrollment field in my courses collection so i could easily get the answer
 //  currentEnrollment > 20
-import CourseModel from "../../models/Course.js";
+import CourseModel from "../../../models/Course.js";
 async function challenge07() {
   try {
     // const result = await CourseModel.find().where('currentEnrollment').gt(20);

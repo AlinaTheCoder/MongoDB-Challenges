@@ -2,7 +2,7 @@
 Update the GPA of student with studentId "STU001" to 3.8.
 */
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge14() {
   try {
     const result = await StudentModel.findByIdAndUpdate(

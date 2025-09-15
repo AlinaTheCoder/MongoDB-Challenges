@@ -1,7 +1,7 @@
 /* 
 Find all enrollments for the "Fall2024" semester.
 */
-import EnrollmentModel from "../../models/Enrollment.js";
+import EnrollmentModel from "../../../models/Enrollment.js";
 async function challenge09() {
   try {
     // again if you want to have some specific fields only then you can specify them in the 2nd argument of the find method

@@ -2,7 +2,7 @@
 Find all students from the "Computer Science" department.
 */
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge06() {
   try {
     // if i only want to get only specific fields then add second params as well in the find that you want to have

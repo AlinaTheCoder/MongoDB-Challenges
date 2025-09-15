@@ -2,7 +2,7 @@
 Increment the currentEnrollment count by 1 for course "CS101".
 */
 
-import CourseModel from "../../models/Course.js";
+import CourseModel from "../../../models/Course.js";
 async function challenge17() {
   try {
     const result = await CourseModel.findByIdAndUpdate(

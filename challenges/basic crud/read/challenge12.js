@@ -3,7 +3,7 @@ Get only the first name, last name, and email of all students (use projection).
 */
 
 //  very simple halwa hai ye tou
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge12() {
   try {
     const result = await StudentModel.find(

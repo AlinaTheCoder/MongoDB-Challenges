@@ -2,7 +2,7 @@
 Create a student with a complete address and emergency contact information.
 */
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge05() {
   try {
     const newStudent = {

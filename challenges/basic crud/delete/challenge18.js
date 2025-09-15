@@ -2,7 +2,7 @@
 Delete all enrollments where the grade is "F".
 */
 
-import EnrollmentModel from "../../models/Enrollment.js";
+import EnrollmentModel from "../../../models/Enrollment.js";
 async function challenge18() {
   try {
     const result = await EnrollmentModel.deleteMany({ grade: "F" });

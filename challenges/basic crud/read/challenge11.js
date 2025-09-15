@@ -1,7 +1,7 @@
 /* 
 Find all courses taught by instructors whose names contain "Dr.".
 */
-import CourseModel from "../../models/Course.js";
+import CourseModel from "../../../models/Course.js";
 async function challenge11() {
   try {
     const result = await CourseModel.find({

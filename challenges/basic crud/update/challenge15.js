@@ -2,7 +2,7 @@
 Update all students from "Physics" department to have isActive status as false.
 */
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge15() {
   try {
     const result = await StudentModel.updateMany(

@@ -4,5 +4,5 @@ import "dotenv/config";
 import connectDb from "./config/db.js";
 connectDb();
 
-import challenge20 from "./challenges/delete/challenge20.js";
-challenge20();
+import challenge35 from "./challenges/intermediate/03_field_operations/challenge35.js";
+challenge35();

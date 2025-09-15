@@ -3,7 +3,7 @@ Find students whose GPA is greater than 3.5 and are currently active .
 */
 //  very simple gpa is there in the students collection and also isActive (true/false) so have to check these two things
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge08() {
   try {
     // const result = await StudentModel.find({ isActive: true }).gt("gpa", 3.5);

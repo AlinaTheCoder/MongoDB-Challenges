@@ -2,7 +2,7 @@
 Find students who live in "California" state (nested field query).
 */
 
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 async function challenge13() {
   try {
     const result = await StudentModel.find(

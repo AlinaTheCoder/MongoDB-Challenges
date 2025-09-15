@@ -2,7 +2,7 @@
 Delete all courses that have 0 current enrollment and are not active.
 */
 
-import CourseModel from "../../models/Course.js";
+import CourseModel from "../../../models/Course.js";
 async function challenge20(params) {
   try {
     const result = await CourseModel.deleteMany({

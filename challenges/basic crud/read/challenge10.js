@@ -2,7 +2,7 @@
 Find students whose first name starts with "A" and are enrolled after 2022.
 */
 // very simple have to check two things first name and enrollmentYear from the students collection
-import StudentModel from "../../models/Student.js";
+import StudentModel from "../../../models/Student.js";
 
 async function challenge10() {
   try {
